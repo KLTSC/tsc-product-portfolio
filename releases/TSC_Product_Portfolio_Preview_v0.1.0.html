@@ -1,0 +1,1358 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TSC | Product Portfolio Explorer</title><style>:root{font-family:Inter,Arial,sans-serif;color:#1e3044;background:#f3f6f9;font-size:14px;--navy:#173b60;--blue:#176a98;--line:#d6dfe7;--muted:#607387}*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button{background:white;color:var(--navy);border:1px solid var(--line);border-radius:6px;padding:9px 13px;cursor:pointer}button:hover{background:#eaf2f8}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #57a8ce;outline-offset:2px}button.primary,button[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy)}button:disabled{opacity:.5;cursor:not-allowed}a{color:#12628d}h1,h2,h3,p{margin-top:0}h1{font-size:32px;letter-spacing:-.7px;margin-bottom:10px}h2{font-size:21px;margin-bottom:6px}p{line-height:1.5;color:var(--muted)}.top{background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:22px;padding:17px 4vw}.brand{font-size:30px;font-weight:900;letter-spacing:-2px;color:var(--navy)}.brand span{font-size:11px;letter-spacing:2px}.head-title{font-weight:600;border-left:1px solid var(--line);padding-left:20px}.internal{margin-left:auto;color:#9a6325;background:#fff5e6;border-radius:5px;padding:6px 10px;font-size:11px;letter-spacing:1px}main{max-width:1500px;margin:0 auto;padding:28px 4vw}.intro{background:linear-gradient(115deg,#173b60,#245778);color:#fff;padding:28px;border-radius:12px}.intro p{color:#d5e4ed}.eyebrow{font-size:10px;letter-spacing:2px;color:#b7d5e6;margin-bottom:12px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#ffffff28;border-radius:6px;overflow:hidden;margin-top:24px}.stat{padding:16px;background:#224866}.stat strong{display:block;font-size:28px}.stat span{font-size:12px;color:#c2d8e7}.tabs{display:flex;gap:3px;border-bottom:1px solid var(--line);margin:22px 0 15px;overflow:auto}.tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;background:transparent;white-space:nowrap;font-weight:600;padding:13px}.tabs button[aria-selected=true]{border-bottom-color:var(--blue);color:var(--blue)}.toolbar{display:flex;gap:12px;align-items:end;flex-wrap:wrap;background:white;border:1px solid var(--line);padding:16px;border-radius:8px;margin-bottom:18px}.toolbar label{display:flex;flex-direction:column;gap:5px;font-size:11px;font-weight:600;color:var(--muted);flex:1;min-width:135px}.toolbar label:first-child{flex:2;min-width:200px}input,select{border:1px solid var(--line);padding:10px;border-radius:5px;background:white;width:100%;color:#1e3044}.view{background:white;border:1px solid var(--line);border-radius:10px;padding:22px;min-height:280px}.section-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}.section-heading p{margin:0}.actions{display:flex;gap:6px;flex-wrap:wrap}.zoomrow{display:flex;align-items:center;gap:9px;padding:10px 0;font-size:12px;color:var(--muted)}.zoomrow button{padding:4px 10px}.zoomrow span:last-child{margin-left:auto}.tree details{margin:5px 0}.tree details>div{padding-left:22px;border-left:1px solid var(--line);margin-left:8px}.tree summary{cursor:pointer;padding:9px 10px;background:#f4f7fa;border-radius:5px;font-weight:600}.tree .domain>summary{background:#e7eff6;color:var(--navy);font-size:16px}.count{font-weight:400;font-size:11px;color:var(--muted);margin-left:10px}.model-row{display:flex;align-items:center;gap:8px;padding:5px 0}.model-row button:first-child{border:0;background:transparent;text-align:left;padding:5px 7px;text-decoration:underline;text-decoration-color:#b1c7d8;text-underline-offset:3px}.model-row button:last-child{font-size:11px;padding:4px 8px;margin-left:auto}.empty{font-style:italic;color:var(--muted);padding:10px}.map-viewport{overflow:auto;border:1px solid var(--line);border-radius:8px;background:#f6f9fc;padding:16px;max-height:75vh}.map-canvas{display:inline-block;min-width:max-content;transform-origin:top left}.map-root{font-weight:700;font-size:18px;background:var(--navy);color:white;padding:14px 24px;border-radius:8px;width:max-content;margin:0 auto 28px;position:relative}.map-root:after{content:"";position:absolute;left:50%;height:28px;top:100%;border-left:1px solid #93aabd}.map-grid{display:grid;grid-template-columns:repeat(5,270px);gap:12px;position:relative}.map-grid:before{content:"";position:absolute;left:135px;right:135px;top:-14px;border-top:1px solid #93aabd}.map-domain{position:relative;border:1px solid var(--line);background:#fff;border-radius:8px;padding:10px;min-width:0}.map-domain:before{content:"";position:absolute;left:50%;top:-14px;height:14px;border-left:1px solid #93aabd}.map-domain h3{font-size:14px;color:white;background:#235579;border-radius:5px;padding:10px;min-height:53px;margin-bottom:10px}.map-category{border-left:3px solid #8cb1cb;margin:10px 0;padding-left:8px}.map-category h4{font-size:12px;margin:0 0 6px;color:#173b60}.map-family{margin:8px 0 5px;font-size:11px;font-weight:700;color:#526b80}.map-model{display:block;width:100%;text-align:left;padding:4px 6px;margin:3px 0;font-size:11px;border-radius:4px}.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:12px}.product{border:1px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:9px}.product h3{font-size:18px;margin:0;color:var(--navy)}.product p{font-size:12px;margin:0}.product .actions{margin-top:auto}.tag{display:inline-block;font-size:10px;color:#386080;background:#eaf1f7;border-radius:4px;padding:4px 7px}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:12px}th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.5}th{background:#eaf1f7;color:#173b60}td{min-width:100px}dialog{border:1px solid var(--line);border-radius:12px;max-width:620px;width:90%;padding:24px;color:#1e3044}dialog::backdrop{background:#142e4788}dialog form{text-align:right;margin-top:16px}.notice{border-left:3px solid #a6b8c8;background:#e9eff4;color:#52687c;padding:14px;margin-top:20px;line-height:1.6;font-size:12px}footer{max-width:1500px;margin:auto;padding:0 4vw 24px;color:var(--muted);font-size:11px}#printArea{display:none}[hidden]{display:none!important}@media(max-width:650px){.top{gap:8px;flex-wrap:wrap}.head-title{font-size:12px;padding-left:8px}.internal{font-size:9px}.intro{padding:20px}.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:25px}.view{padding:14px}.toolbar label{min-width:120px}}@page{size:A3 landscape;margin:12mm}@media print{body{background:white;color:black}body>header,body>main,body>footer,body>dialog{display:none!important}#printArea{display:block!important;font-size:10pt}#printArea h1{font-size:22pt;color:#173b60}#printArea h2{font-size:16pt;background:#e7eff6;padding:6pt;color:#173b60}#printArea h3{font-size:12pt;margin:6pt 0;color:#173b60}#printArea .print-domain{break-before:page}#printArea .print-domain:first-of-type{break-before:auto}#printArea .print-category{break-inside:avoid;border-left:2pt solid #8cb1cb;padding-left:8pt;margin:8pt 0}#printArea .print-family{font-weight:bold;margin:5pt 0}#printArea .print-models{margin:3pt 0 6pt 14pt;line-height:1.5}#printArea .print-columns{columns:3;column-gap:18pt}#printArea .print-domain h2{break-after:avoid}#printArea .print-cover{break-after:page}#printArea .map-grid{grid-template-columns:repeat(5,1fr);gap:8pt}#printArea .map-grid:before,#printArea .map-domain:before,#printArea .map-root:after{display:none}#printArea .map-domain{padding:6pt}#printArea .map-domain h3{background:#e7eff6;color:#173b60;min-height:0}#printArea .map-root{background:none;color:#173b60;margin-bottom:8pt}#printArea .map-category{font-size:9pt;break-inside:avoid}#printArea .map-category h4{font-size:10pt}#printArea .map-family{font-size:9pt}#printArea .map-model{border:0;padding:0;margin:0;font-size:9pt;white-space:normal}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}.map-domain:nth-child(1){--accent:#004c97}.map-domain:nth-child(2){--accent:#007da5}.map-domain:nth-child(3){--accent:#d00032}.map-domain:nth-child(4){--accent:#b95109}.map-domain:nth-child(5){--accent:#007b87}.map-domain h3{background:var(--accent,#004c97)}.map-category{border-left-color:var(--accent,#004c97)}.intro{background:linear-gradient(115deg,#004c97,#176a98)}.tabs button[aria-selected=true]{border-bottom-color:#e4002b}.map-model{font-size:12px}</style></head>
+<body><header class="top"><div class="brand">TSC <span>GROUP</span></div><div class="head-title">Product Portfolio Explorer</div><span class="internal">INTERNAL · MANAGEMENT PREVIEW</span></header>
+<main>
+<section class="intro"><div class="eyebrow">PRODUCT MANAGEMENT / PORTFOLIO INTELLIGENCE</div><h1>TSC Group Product Portfolio</h1><p>Functional taxonomy, product references and ecosystem relationships in one place.</p><div id="stats" class="stats"></div></section>
+<nav aria-label="Portfolio views" class="tabs" id="tabs"><button data-view="overview" aria-selected="true">Portfolio Overview</button><button data-view="catalog" aria-selected="false">Product Catalog</button><button data-view="items" aria-selected="false">Accessories &amp; Supplies</button><button data-view="links" aria-selected="false">Relationships</button><button data-view="compare" aria-selected="false">Compare <span id="compareCount">0</span></button></nav>
+<section class="toolbar" id="filters"><label>Search<input id="search" type="search" placeholder="Model, series, technology…"></label><label>Domain<select id="domain"><option value="">All domains</option></select></label><label>Category<select id="category"><option value="">All categories</option></select></label><label>Organization<select id="org"><option value="">All organizations</option><option>TSC HQ</option><option>TSC KR</option></select></label><button id="reset">Reset filters</button></section>
+<section id="overview" class="view"><div class="section-heading"><div><h2>Portfolio architecture</h2><p>Domain → Category → Family → Model · SKU mapping pending</p></div><div class="actions"><button id="treeMode" aria-pressed="true">Tree view</button><button id="mapMode" aria-pressed="false">Portfolio map</button><button id="expand">Expand all</button><button id="collapse">Collapse all</button><button class="primary" id="pdf">Poster PDF / SVG</button></div></div><div class="zoomrow"><span>Map scale</span><button id="minus" aria-label="Zoom out">−</button><output id="zoom">100%</output><button id="plus" aria-label="Zoom in">+</button><span id="overviewCount"></span></div><div id="tree" class="tree"></div><div id="map" class="map-viewport" hidden><div id="mapCanvas"></div></div></section>
+<section id="catalog" class="view" hidden><div class="section-heading"><div><h2>Product catalog</h2><p id="catalogCount"></p></div><button id="compareGo" class="primary">Compare selected</button></div><div id="products" class="product-grid"></div></section>
+<section id="items" class="view" hidden><h2>Accessory &amp; consumable master</h2><p>Independent item records; no duplicate entries under each compatible device.</p><div id="itemList"></div></section>
+<section id="links" class="view" hidden><h2>Product relationships</h2><p>Many-to-many links. Candidate compatibility is not approved compatibility.</p><div id="linkList"></div></section>
+<section id="compare" class="view" hidden><div class="section-heading"><div><h2>Compare products</h2><p>Choose up to four models from the catalog or portfolio tree.</p></div><button id="clearCompare">Clear selection</button></div><div id="compareTable"></div></section>
+<aside class="notice"><strong>Data quality notice</strong> · Taxonomy is a working draft. Public reference listings do not confirm active lifecycle, orderable SKU, availability or validated compatibility. Family assignments require PM approval. Internal use only.</aside></main><footer>Management Preview v0.1.0 · <span id="date"></span> · TSC Group internal reference</footer>
+<dialog id="detail"><div id="detailBody"></div><form method="dialog"><button class="primary">Close</button></form></dialog><section id="printArea" aria-hidden="true"></section><noscript>JavaScript is required to browse this portfolio.</noscript><script>window.PORTFOLIO = {
+  "version": "0.1.0",
+  "date": "2026-12-10",
+  "domains": [
+    [
+      "P",
+      "Printing Systems",
+      [
+        "Mobile Printers",
+        "Desktop Printers",
+        "Industrial Printers",
+        "Print Engines & Modules",
+        "Specialty Print Systems"
+      ]
+    ],
+    [
+      "C",
+      "Enterprise Computing & Data Capture",
+      [
+        "Handheld Mobile Computers",
+        "Enterprise Tablets",
+        "Dedicated Barcode Scanners",
+        "RFID Readers & Data Capture",
+        "Wearable Data Capture Devices"
+      ]
+    ],
+    [
+      "T",
+      "Payment & Self-Service Systems",
+      [
+        "Payment Terminals",
+        "Retail Transaction Devices",
+        "Interactive Kiosks & Self-Service"
+      ]
+    ],
+    [
+      "V",
+      "Vehicle & Connected Devices",
+      [
+        "Vehicle-Mounted Computers",
+        "Vehicle / Telematics Gateways",
+        "Connected Edge Devices"
+      ]
+    ],
+    [
+      "S",
+      "Software & Platforms",
+      [
+        "Enterprise Device Management",
+        "Printer Fleet Management",
+        "Label Design & Print Workflow",
+        "Enterprise Integration & Middleware",
+        "Utilities, SDKs & Configuration Tools",
+        "Application / Vertical Software"
+      ]
+    ]
+  ],
+  "products": [
+    {
+      "category": "P01",
+      "family": "Alpha Series – 3-inch",
+      "model": "Alpha-30L",
+      "organization": "TSC HQ",
+      "technology": "3-inch mobile; direct thermal; NFC; Bluetooth/Wi-Fi options",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Workbook example + official reference",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P01",
+      "family": "Alpha Series – 3-inch",
+      "model": "Alpha-30RB",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P01",
+      "family": "Alpha Series – 3-inch",
+      "model": "Alpha-30RW",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P01",
+      "family": "Alpha Series – 4-inch",
+      "model": "Alpha-40L",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P01",
+      "family": "Alpha Series – 2-inch",
+      "model": "Alpha-2R",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P01",
+      "family": "TDM Series",
+      "model": "TDM-20",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P01",
+      "family": "TDM Series",
+      "model": "TDM-30",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P01",
+      "family": "RE Series",
+      "model": "RE310",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "DA Series – 4-inch",
+      "model": "DA210",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "DA Series – 4-inch",
+      "model": "DA220",
+      "organization": "TSC HQ",
+      "technology": "4-inch desktop; direct thermal; 203 dpi; Ethernet/Wi-Fi option",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Workbook example + official reference",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "DA Series – 4-inch",
+      "model": "DA310",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "DA Series – 4-inch",
+      "model": "DA320",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TC Series",
+      "model": "TC200",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TC Series",
+      "model": "TC210",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TC Series",
+      "model": "TC300",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TC Series",
+      "model": "TC310",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TE Series",
+      "model": "TE200",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TE Series",
+      "model": "TE210",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TE Series",
+      "model": "TE300",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TE Series",
+      "model": "TE310",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "DH Series",
+      "model": "DH220",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "DH Series",
+      "model": "DH220T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "DH Series",
+      "model": "DH240T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "DH Series",
+      "model": "DH320",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "DH Series",
+      "model": "DH320T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "DH Series",
+      "model": "DH340T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TH Series",
+      "model": "TH220T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TH Series",
+      "model": "TH240",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TH Series",
+      "model": "TH240T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TH Series",
+      "model": "TH320T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TH Series",
+      "model": "TH340",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TH Series",
+      "model": "TH340T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "DL Series",
+      "model": "DL240",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "DL Series",
+      "model": "DL241",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TL Series",
+      "model": "TL240",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TL Series",
+      "model": "TL241",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TL Series",
+      "model": "TL340",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TL Series",
+      "model": "TL341",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TDP Series",
+      "model": "TDP-225W",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TDP Series",
+      "model": "TDP-244",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TDP Series",
+      "model": "TDP-247",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TDP Series",
+      "model": "TDP-324W",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TDP Series",
+      "model": "TDP-345",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TX Series",
+      "model": "TX210",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TX Series",
+      "model": "TX310",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P02",
+      "family": "TX Series",
+      "model": "TX610",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MB241 Series",
+      "model": "MB241",
+      "organization": "TSC HQ",
+      "technology": "4-inch industrial; direct thermal / thermal transfer; optional RFID upgrade",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Workbook example + official reference",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MB241 Series",
+      "model": "MB341",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MB241 Series",
+      "model": "MB241T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MB241 Series",
+      "model": "MB341T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "ML Series",
+      "model": "ML240",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "ML Series",
+      "model": "ML340",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "ML Series",
+      "model": "ML240P",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "ML Series",
+      "model": "ML340P",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "ML Series",
+      "model": "ML241P",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "ML Series",
+      "model": "ML341P",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MH241 Series",
+      "model": "MH241",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MH241 Series",
+      "model": "MH341",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MH241 Series",
+      "model": "MH641",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MH241 Series",
+      "model": "MH241P",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MH241 Series",
+      "model": "MH341P",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MH241 Series",
+      "model": "MH641P",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MH241 Series",
+      "model": "MH241T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MH241 Series",
+      "model": "MH341T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MH241 Series",
+      "model": "MH641T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MH241 Series",
+      "model": "MH261T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MH241 Series",
+      "model": "MH361T",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MX241P Series",
+      "model": "MX241P",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MX241P Series",
+      "model": "MX341P",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "MX241P Series",
+      "model": "MX641P",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "TTP Series",
+      "model": "TTP-384MT",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "TTP Series",
+      "model": "TTP-2610MT",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "Enterprise series (mapping draft)",
+      "model": "T800",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "Enterprise series (mapping draft)",
+      "model": "T4000",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "Enterprise series (mapping draft)",
+      "model": "T6000e",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P03",
+      "family": "Enterprise series (mapping draft)",
+      "model": "T8000",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P04",
+      "family": "PEX-2000 Series",
+      "model": "PEX-2240L",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P04",
+      "family": "PEX-2000 Series",
+      "model": "PEX-2240R",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P04",
+      "family": "PEX-2000 Series",
+      "model": "PEX-2260L",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P04",
+      "family": "PEX-2000 Series",
+      "model": "PEX-2260R",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P04",
+      "family": "PEX-2000 Series",
+      "model": "PEX-2340L",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P04",
+      "family": "PEX-2000 Series",
+      "model": "PEX-2340R",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P04",
+      "family": "PEX-2000 Series",
+      "model": "PEX-2360L",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P04",
+      "family": "PEX-2000 Series",
+      "model": "PEX-2360R",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P04",
+      "family": "PEX-2000 Series",
+      "model": "PEX-2640L",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P04",
+      "family": "PEX-2000 Series",
+      "model": "PEX-2640R",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P04",
+      "family": "PEX-1000 Series",
+      "model": "PEX1100",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "P04",
+      "family": "PEX-1000 Series",
+      "model": "PEX1200",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://usca.tscprinters.com/en/psti-compliance-documents",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "C01",
+      "family": "Family TBD",
+      "model": "S50",
+      "organization": "TSC KR",
+      "technology": "Rugged handheld; Android; 5G; 1D/2D scanner; optional RFID sled",
+      "source": "https://www.bluebirdcorp.com/",
+      "evidence": "Workbook example + official reference",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "C01",
+      "family": "Family TBD",
+      "model": "S20",
+      "organization": "TSC KR",
+      "technology": "",
+      "source": "https://www.bluebirdcorp.com/",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "C04",
+      "family": "Family TBD",
+      "model": "FR901",
+      "organization": "TSC KR",
+      "technology": "",
+      "source": "https://bluebirdcorp.com/products/RFID-Solutions",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "C04",
+      "family": "Family TBD",
+      "model": "DR901",
+      "organization": "TSC KR",
+      "technology": "",
+      "source": "https://bluebirdcorp.com/products/RFID-Solutions",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "C04",
+      "family": "Family TBD",
+      "model": "DR900",
+      "organization": "TSC KR",
+      "technology": "",
+      "source": "https://bluebirdcorp.com/products/RFID-Solutions",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "T02",
+      "family": "Family TBD",
+      "model": "SP60-M",
+      "organization": "TSC KR",
+      "technology": "",
+      "source": "https://www.bluebirdcorp.com/products/Payment-Terminals/Retail-Mobility",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "T02",
+      "family": "Family TBD",
+      "model": "EF550 Pay",
+      "organization": "TSC KR",
+      "technology": "",
+      "source": "https://www.bluebirdcorp.com/products/Payment-Terminals/Retail-Mobility",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "T02",
+      "family": "Family TBD",
+      "model": "RT104 PAY",
+      "organization": "TSC KR",
+      "technology": "",
+      "source": "https://www.bluebirdcorp.com/products/Payment-Terminals/Retail-Mobility",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "T03",
+      "family": "Family TBD",
+      "model": "FX50",
+      "organization": "TSC KR",
+      "technology": "",
+      "source": "https://bluebirdcorp.com/products/Interactive-KIOSK",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": "Official page marked coming soon"
+    },
+    {
+      "category": "T03",
+      "family": "Family TBD",
+      "model": "T10 Kiosk",
+      "organization": "TSC KR",
+      "technology": "",
+      "source": "https://bluebirdcorp.com/products/Interactive-KIOSK",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "S01",
+      "family": "Family TBD",
+      "model": "BOSNest",
+      "organization": "TSC KR",
+      "technology": "",
+      "source": "https://bluebirdcorp.com/about/resource-library/?page=3&sc=",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "S02",
+      "family": "Family TBD",
+      "model": "TSC Console",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://info.tscprinters.com/tsc-console-en",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    },
+    {
+      "category": "S03",
+      "family": "Family TBD",
+      "model": "BarTender UltraLite",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://info.tscprinters.com/tsc-printsuite",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": "Partner software; ownership not implied"
+    },
+    {
+      "category": "S05",
+      "family": "Family TBD",
+      "model": "DiagTool",
+      "organization": "TSC HQ",
+      "technology": "",
+      "source": "https://apac.tscprinters.com/en/downloads",
+      "evidence": "Official reference; mapping provisional",
+      "lifecycle": "Not confirmed",
+      "sku": "",
+      "note": ""
+    }
+  ],
+  "items": [
+    {
+      "name": "4-Slot Battery Charger (Alpha-30L)",
+      "role": "Accessory / Option",
+      "subcategory": "Power & Charging",
+      "spec": "4-slot battery charging station",
+      "sku": "",
+      "note": "Exact configuration and PN TBD"
+    },
+    {
+      "name": "8300-PWX Premium Wax Ribbon",
+      "role": "Consumable",
+      "subcategory": "Thermal Transfer Ribbon",
+      "spec": "PWX premium wax formulation",
+      "sku": "",
+      "note": "Variant width, length, core and ink-side TBD"
+    }
+  ],
+  "links": [
+    [
+      "Alpha-30L",
+      "OPTION_FOR",
+      "4-Slot Battery Charger (Alpha-30L)",
+      "Workbook example; PN TBD"
+    ],
+    [
+      "Alpha-40L",
+      "OPTION_FOR",
+      "4-Slot Battery Charger (Alpha-30L)",
+      "Workbook example; PN TBD"
+    ],
+    [
+      "MB241",
+      "CONSUMES",
+      "8300-PWX Premium Wax Ribbon",
+      "Candidate only; validate ribbon dimensions, core, ink side and media"
+    ]
+  ]
+};
+</script><script>(()=>{"use strict";
+const D=window.PORTFOLIO,$=id=>document.getElementById(id),E=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));const products=D.products.map((p,i)=>({...p,id:i}));const cats=D.domains.flatMap(([code,domain,labels])=>labels.map((label,i)=>({code:code+String(i+1).padStart(2,"0"),domain:code,label,domainName:domain})));const catBy=code=>cats.find(c=>c.code===code)||{label:code,domainName:""};const selected=new Set();let view="overview",mode="tree",scale=1;const opt=(value,label)=>'<option value="'+E(value)+'">'+E(label)+'</option>';const group=(rows)=>{const families=new Map();for(const p of rows){if(!families.has(p.family))families.set(p.family,[]);families.get(p.family).push(p)}return families};
+$("stats").innerHTML=[[D.domains.length,"Functional domains"],[cats.length,"Categories"],[products.length,"Product references"],[D.items.length,"Catalog item examples"]].map(([n,t])=>'<div class="stat"><strong>'+n+'</strong><span>'+E(t)+'</span></div>').join("");$("date").textContent=D.date;$("domain").insertAdjacentHTML("beforeend",D.domains.map(d=>opt(d[0],d[1])).join(""));
+function catOptions(){const old=$("category").value;const d=$("domain").value;$("category").innerHTML=opt("","All categories")+cats.filter(c=>!d||c.domain===d).map(c=>opt(c.code,c.code+" · "+c.label)).join("");if([...$("category").options].some(o=>o.value===old))$("category").value=old}
+function filtered(){const q=$("search").value.trim().toLowerCase(),d=$("domain").value,c=$("category").value,o=$("org").value;return products.filter(p=>(!d||p.category.startsWith(d))&&(!c||p.category===c)&&(!o||p.organization===o)&&(!q||[p.model,p.family,p.technology,p.organization,p.category,catBy(p.category).label,catBy(p.category).domainName].join(" ").toLowerCase().includes(q)))}
+function detailBtn(p,cls=""){return '<button class="'+cls+'" data-detail="'+p.id+'">'+E(p.model)+'</button>'}
+function compareBtn(p){return '<button data-pick="'+p.id+'" aria-pressed="'+selected.has(p.id)+'">'+(selected.has(p.id)?"Selected":"+ Compare")+'</button>'}
+const cnt=n=>'<span class="count">'+n+' models</span>';
+function drawTree(rows){const d=$("domain").value,c=$("category").value;return D.domains.filter(x=>!d||d===x[0]).map(([code,label])=>{const domainRows=rows.filter(p=>p.category.startsWith(code));return '<details class="domain" open><summary>'+E(code+" · "+label)+cnt(domainRows.length)+'</summary><div>'+cats.filter(x=>x.domain===code&&(!c||c===x.code)).map(x=>{const ps=rows.filter(p=>p.category===x.code);return '<details open><summary>'+E(x.code+" · "+x.label)+cnt(ps.length)+'</summary><div>'+([...group(ps)].map(([family,models])=>'<details open><summary>'+E(family)+cnt(models.length)+'</summary><div>'+models.map(p=>'<div class="model-row">'+detailBtn(p)+compareBtn(p)+'</div>').join("")+'</div></details>').join("")||'<div class="empty">No mapped records in current view</div>')+'</div></details>'}).join("")+'</div></details>'}).join("")}
+function mapHTML(rows,full=false){const d=full?"":$("domain").value,c=full?"":$("category").value;return '<div class="map-root">TSC Group Product Portfolio</div><div class="map-grid">'+D.domains.filter(x=>!d||d===x[0]).map(([code,label])=>'<div class="map-domain"><h3>'+E(code+" · "+label)+'</h3>'+cats.filter(x=>x.domain===code&&(!c||c===x.code)).map(x=>{const ps=rows.filter(p=>p.category===x.code);return '<div class="map-category"><h4>'+E(x.code+" · "+x.label)+cnt(ps.length)+'</h4>'+([...group(ps)].map(([f,ms])=>'<div class="map-family">'+E(f)+'</div>'+ms.map(p=>full?'<div class="map-model">'+E(p.model)+'</div>':detailBtn(p,"map-model")).join("")).join("")||'<div class="empty">Not mapped</div>')+'</div>'}).join("")+'</div>').join("")+'</div>'}
+function table(headers,rows){return '<div class="table-wrap"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+E(h)+'</th>').join("")+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+E(c||"—")+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>'}
+function drawCompare(){const ps=[...selected].map(i=>products[i]);$("compareCount").textContent=ps.length;$("compareTable").innerHTML=ps.length?table(["Attribute",...ps.map(p=>p.model)],[["Domain",...ps.map(p=>catBy(p.category).domainName)],["Category",...ps.map(p=>catBy(p.category).label)],["Family",...ps.map(p=>p.family)],["Organization",...ps.map(p=>p.organization)],["Technology / specification",...ps.map(p=>p.technology||"Not verified")],["Lifecycle",...ps.map(p=>p.lifecycle)],["SKU / PN",...ps.map(p=>p.sku||"Not mapped")],["Evidence",...ps.map(p=>p.evidence)],["Note",...ps.map(p=>p.note)]])+ '<div class="actions">'+ps.map(p=>'<a href="'+E(p.source)+'" target="_blank" rel="noopener noreferrer">Source: '+E(p.model)+'</a>').join("")+'</div>':'<p class="empty">Select products to compare. Specification coverage is limited in this MVP.</p>'}
+function render(){const rows=filtered();$("tree").innerHTML=drawTree(rows);$("mapCanvas").className="map-canvas";$("mapCanvas").innerHTML=mapHTML(rows);$("overviewCount").textContent=rows.length+" of "+products.length+" records";$("catalogCount").textContent=rows.length+" matching references";$("products").innerHTML=rows.map(p=>'<article class="product"><span class="tag">'+E(p.category+" · "+p.organization)+'</span><h3>'+E(p.model)+'</h3><p>'+E(p.family)+'</p><p>'+E(p.technology||"Specification not yet verified")+'</p><p>'+E(p.note||p.evidence)+'</p><div class="actions"><button data-detail="'+p.id+'">Details</button>'+compareBtn(p)+'</div></article>').join("")||'<p>No matching products.</p>';drawCompare();setScale()}
+function show(v){view=v;document.querySelectorAll(".view").forEach(el=>el.hidden=el.id!==v);document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.view===v)));$("filters").hidden=!["overview","catalog"].includes(v);drawCompare()}
+function setMode(m){mode=m;$("tree").hidden=m!=="tree";$("map").hidden=m!=="map";$("treeMode").setAttribute("aria-pressed",String(m==="tree"));$("mapMode").setAttribute("aria-pressed",String(m==="map"));$("expand").disabled=m!=="tree";$("collapse").disabled=m!=="tree";$("minus").disabled=m!=="map";$("plus").disabled=m!=="map"}
+function setScale(){$("mapCanvas").style.zoom=scale;$("zoom").value=Math.round(scale*100)+"%"}
+function openDetail(p){$("detailBody").innerHTML='<span class="tag">'+E(p.category+" · "+p.organization)+'</span><h2>'+E(p.model)+'</h2>'+table(["Field","Value"],[["Family",p.family],["Category",catBy(p.category).label],["Technology",p.technology||"Not verified"],["Lifecycle",p.lifecycle],["SKU / PN",p.sku||"Not mapped"],["Evidence",p.evidence],["Notes",p.note]])+'<p><a href="'+E(p.source)+'" target="_blank" rel="noopener noreferrer">Official reference / downloads</a></p>'+table(["Relationship","Item","Conditions"],D.links.filter(l=>l[0]===p.model).map(l=>l.slice(1)))+compareBtn(p);$("detail").showModal()}
+function exportPDF(){const colors=["#004C97","#007DA5","#D00032","#B95109","#007B87"];const W=2400,CW=440,gap=24,M=52,top=186;const split=(s,n)=>{const out=[];let line="";for(const word of String(s).split(/\s+/)){if(line&&(line+" "+word).length>n){out.push(line);line=word}else line=(line+" "+word).trim()}if(line)out.push(line);return out};const text=(x,y,s,size=18,fill="#263B50",weight=400)=>'<text x="'+x+'" y="'+y+'" font-family="Arial,sans-serif" font-size="'+size+'" font-weight="'+weight+'" fill="'+fill+'">'+E(s)+'</text>';const rect=(x,y,w,h,fill,stroke="none",rx=8)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'" stroke="'+stroke+'"/>';let body="",maxY=0;D.domains.forEach(([code,label],i)=>{const x=M+i*(CW+gap),color=colors[i],center=x+CW/2;let y=top;body+='<path d="M1200 124 V150 H'+center+' V'+top+'" stroke="#8AA0B2" stroke-width="2" fill="none"/>';body+=rect(x,y,CW,76,color);split(code+" · "+label,35).forEach((line,j)=>body+=text(x+18,y+28+j*24,line,20,"#FFFFFF",700));y+=96;cats.filter(c=>c.domain===code).forEach(c=>{const lines=[];for(const [family,ms] of group(products.filter(p=>p.category===c.code))){lines.push({s:family,b:true});split(ms.map(p=>p.model).join(" · "),39).forEach(s=>lines.push({s,b:false}))}if(!lines.length)lines.push({s:"No mapped records",b:false});const title=split(c.code+" · "+c.label,38);const h=22+title.length*24+lines.length*22+20;body+=rect(x,y,CW,h,"#FFFFFF","#D9E3EC");body+=rect(x,y,6,h,color,"none",3);let yy=y+26;title.forEach(s=>{body+=text(x+18,yy,s,19,color,700);yy+=24});yy+=8;lines.forEach(l=>{body+=text(x+(l.b?18:28),yy,l.s,l.b?17:16,"#263B50",l.b?700:400);yy+=22});y+=h+14});maxY=Math.max(maxY,y)});const H=maxY+50;const svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'">'+rect(0,0,W,H,"#F4F8FC","none",0)+text(M,46,"TSC GROUP / PRODUCT PORTFOLIO",26,"#004C97",700)+text(M,75,"Management preview · v0.1.0 · "+D.date+" · Internal draft",17,"#607387")+rect(970,82,460,42,"#004C97")+text(1002,110,"TSC Group Product Portfolio",23,"#FFFFFF",700)+body+text(M,H-20,"Provisional mapping · Lifecycle, availability, SKU and compatibility require internal validation.",16,"#607387")+'</svg>';const url=URL.createObjectURL(new Blob([svg],{type:"image/svg+xml"}));const w=window.open("","_blank");if(!w){const a=document.createElement("a");a.href=url;a.download="TSC_Portfolio.svg";a.click();return}const pageW=Math.ceil(W*.264583),pageH=Math.ceil(H*.264583);w.document.write('<!doctype html><html><head><title>TSC Portfolio Poster</title><style>body{margin:0;font-family:Arial;background:#eef3f7}header{padding:12px;background:white;display:flex;gap:16px;align-items:center}main{padding:12px}svg{display:block;width:100%;height:auto}button,a{padding:8px;color:#004c97}@page{size:'+pageW+'mm '+pageH+'mm;margin:0}@media print{header{display:none}body,main{margin:0;padding:0;background:white}svg{width:'+pageW+'mm;height:auto;max-height:'+pageH+'mm;max-width:none;break-inside:avoid}}</style></head><body><header><strong>Full portfolio poster</strong><button onclick="window.print()">Save as PDF</button><a download="TSC_Portfolio.svg" href="'+url+'">Download SVG</a></header><main>'+svg+'</main></body></html>');w.document.close()}
+$("itemList").innerHTML=table(["Item","Role","Subcategory","Specification","SKU / PN","Note"],D.items.map(p=>[p.name,p.role,p.subcategory,p.spec,p.sku||"Not mapped",p.note]));$("linkList").innerHTML=table(["Product model","Relationship","Item","Conditions"],D.links);
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.view)show(b.dataset.view);if(b.dataset.detail!==undefined)openDetail(products[Number(b.dataset.detail)]);if(b.dataset.pick!==undefined){const id=Number(b.dataset.pick);if(selected.has(id))selected.delete(id);else if(selected.size>=4){alert("Select a maximum of four products.");return}else selected.add(id);const open=$("detail").open;render();if(open){b.setAttribute("aria-pressed",String(selected.has(id)));b.textContent=selected.has(id)?"Selected":"+ Compare"}}});
+$("search").addEventListener("input",render);$("domain").addEventListener("change",()=>{catOptions();render()});["category","org"].forEach(id=>$(id).addEventListener("change",render));$("reset").onclick=()=>{$("search").value=$("domain").value=$("org").value="";catOptions();$("category").value="";render()};$("treeMode").onclick=()=>setMode("tree");$("mapMode").onclick=()=>setMode("map");$("expand").onclick=()=>document.querySelectorAll("#tree details").forEach(d=>d.open=true);$("collapse").onclick=()=>document.querySelectorAll("#tree details").forEach(d=>d.open=false);$("minus").onclick=()=>{scale=Math.max(.5,scale-.1);setScale()};$("plus").onclick=()=>{scale=Math.min(1.5,scale+.1);setScale()};$("pdf").onclick=exportPDF;$("compareGo").onclick=()=>show("compare");$("clearCompare").onclick=()=>{selected.clear();render()};catOptions();render();setMode("map");show("overview");
+})();</script></body></html>
